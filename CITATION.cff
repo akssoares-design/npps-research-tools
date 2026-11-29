@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "NPPS Research Tools: Systematic and Scoping Reviews"
+type: software
+authors:
+  - family-names: Soares
+    given-names: Ana Karla Silva
+version: "1.3 beta"
+doi: 10.5281/zenodo.24664582
+repository-code: "https://github.com/akssoares-design/npps-research-tools"
+url: "https://akssoares-design.github.io/npps-research-tools/"
